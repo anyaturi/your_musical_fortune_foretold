@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
 
 * {
@@ -103,6 +104,8 @@ button:hover, .playlist-section a:hover {
   color: #21172e;
 }
 
+/* TAROT CARD LAYOUT */
+
 .card-container {
   display: flex;
   justify-content: center;
@@ -112,37 +115,72 @@ button:hover, .playlist-section a:hover {
   margin: 35px auto;
 }
 
+/* CARD FLIP ANIMATION */
+
 .tarot-card {
   width: 175px;
   height: 290px;
-  border: 2px solid #d9b978;
+  border: none;
   border-radius: 8px;
-  background: linear-gradient(145deg, #56376d, #21172e);
-  color: #e7ca8b;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 45px;
+  background: transparent;
+  padding: 0;
   cursor: pointer;
-  box-shadow: 0 8px 25px #0006;
+  perspective: 1000px;
+  box-shadow: none;
   transition: transform 0.3s ease;
 }
 
 .tarot-card:hover {
-  transform: translateY(-12px);
+  transform: translateY(-8px);
 }
 
-.tarot-card img {
+.tarot-card:focus-visible {
+  outline: 3px solid #f4dfb5;
+  outline-offset: 5px;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.9s ease;
+}
+
+.tarot-card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  backface-visibility: hidden;
+  border: 2px solid #d9b978;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px #0006;
+}
+
+.card-front img,
+.card-back img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 6px;
+}
+
+.card-back {
+  transform: rotateY(180deg);
 }
 
 #card-hint {
   color: #cbb7d1;
   font-size: 18px;
 }
+
+/* REVEALED CARD */
 
 #revealed-card {
   margin: 25px auto;
@@ -156,6 +194,7 @@ button:hover, .playlist-section a:hover {
   object-fit: cover;
   border: 2px solid #d9b978;
   border-radius: 8px;
+  box-shadow: 0 8px 25px #0006;
 }
 
 #card-reading {
@@ -165,6 +204,8 @@ button:hover, .playlist-section a:hover {
   line-height: 1.7;
   color: #dfd0df;
 }
+
+/* PLAYLIST SECTION */
 
 .playlist-section {
   border-top: 1px solid #9c7b9e;
@@ -184,16 +225,21 @@ button:hover, .playlist-section a:hover {
   margin-top: 15px;
 }
 
+/* SCREEN ANIMATION */
+
 @keyframes appear {
   from {
     opacity: 0;
     transform: translateY(15px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
+
+/* MOBILE LAYOUT */
 
 @media (max-width: 600px) {
   .tarot-card {
@@ -207,5 +253,10 @@ button:hover, .playlist-section a:hover {
 
   .room::before {
     letter-spacing: 6px;
+  }
+
+  #revealed-card {
+    width: 150px;
+    height: 250px;
   }
 }
