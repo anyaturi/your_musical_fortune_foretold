@@ -4,23 +4,23 @@ const tarotCards = [
   {
     name: "The Sun",
     image: "the-sun.jpg",
-    reading: "A little sunshine is finding its way toward you. This is a time for joy, confidence, new experiences, and appreciating the little things. Let yourself enjoy what's coming.",
-    playlist: "Golden Hour",
-    description: "For sunny days, happy thoughts, and feeling like everything is possible.",
+    reading: "I see the sun peeking through the clouds! This is the day for big, bold steps. Be confident and sparkly because a breakthrough is coming!",
+    playlist: "Sunny Days Ahead",
+    description: "Because today is about feeling like anything is possible.",
     link: "https://open.spotify.com/"
   },
   {
     name: "The Star",
     image: "the-star.jpg",
-    reading: "The Star represents hope, inspiration, and new possibilities. Even when things feel uncertain, there is always something beautiful ahead. Keep believing in the things that make you excited.",
-    playlist: "Written in the Stars",
-    description: "For dreamy nights, hopeful thoughts, and a little bit of magic.",
+    reading: "You might be feeling uncertain right now but that's okay because today is the day for hope. Let everything inspire you and be optimistic in the progress you are making!",
+    playlist: "Starry Night",
+    description: "Today's the day to make a wish upon a Star",
     link: "https://open.spotify.com/"
   },
   {
     name: "The Lovers",
     image: "the-lovers.jpg",
-    reading: "This card is all about connection. It reminds you to appreciate the people who make life special, stay true to yourself, and make room for meaningful relationships.",
+    reading: "Did you hear that click? The puzzle pieces are coming together! You're heading towards alignment. Let your thoughts clear and make conscious choices. Today, they matter.",
     playlist: "Love Letters",
     description: "For romance, friendship, butterflies, and all kinds of love.",
     link: "https://open.spotify.com/"
