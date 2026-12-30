@@ -11,7 +11,8 @@ body {
   font-family: 'Cormorant Garamond', serif;
   color: #f6e9d0;
   background:
-    radial-gradient(ellipse at center, #49315f 0%, #21172e 55%, #100d19 100%);
+    linear-gradient(rgba(16, 10, 25, 0.55), rgba(16, 10, 25, 0.75)),
+    url("images/fortune-room.jpg") center center / cover fixed;
 }
 
 .room {
