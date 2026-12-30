@@ -1,7 +1,7 @@
 const tarotCards = [
   {
     name: "The Sun",
-    image: "the-sun.png",
+    image: "the-sun.jpg",
     reading: "A little sunshine is finding its way toward you. This is a time for joy, confidence, new experiences, and appreciating the little things. Let yourself enjoy what's coming.",
     playlist: "Golden Hour",
     description: "For sunny days, happy thoughts, and feeling like everything is possible.",
@@ -9,7 +9,7 @@ const tarotCards = [
   },
   {
     name: "The Star",
-    image: "the-star.png",
+    image: "the-star.jpg",
     reading: "The Star represents hope, inspiration, and new possibilities. Even when things feel uncertain, there is always something beautiful ahead. Keep believing in the things that make you excited.",
     playlist: "Written in the Stars",
     description: "For dreamy nights, hopeful thoughts, and a little bit of magic.",
@@ -17,7 +17,7 @@ const tarotCards = [
   },
   {
     name: "The Lovers",
-    image: "the-lovers.png",
+    image: "the-lovers.jpg",
     reading: "This card is all about connection. It reminds you to appreciate the people who make life special, stay true to yourself, and make room for meaningful relationships.",
     playlist: "Love Letters",
     description: "For romance, friendship, butterflies, and all kinds of love.",
@@ -25,7 +25,7 @@ const tarotCards = [
   },
   {
     name: "The Fool",
-    image: "the-fool.png",
+    image: "the-fool.jpg",
     reading: "A new adventure might be closer than you think. The Fool represents fresh starts, curiosity, and taking a chance on something unfamiliar. Don't be afraid to embrace the unexpected.",
     playlist: "Life Is an Adventure",
     description: "For spontaneous adventures, new beginnings, and main character moments.",
@@ -33,7 +33,7 @@ const tarotCards = [
   },
   {
     name: "The Moon",
-    image: "the-moon.png",
+    image: "the-moon.jpg",
     reading: "The Moon invites you to trust your imagination and listen to your intuition. Not everything needs to make sense immediately. Sometimes the most interesting discoveries happen in the unknown.",
     playlist: "2 AM Thoughts",
     description: "For late-night drives, daydreams, and getting lost in your thoughts.",
@@ -41,7 +41,7 @@ const tarotCards = [
   },
   {
     name: "The Empress",
-    image: "the-empress.png",
+    image: "the-empress.jpg",
     reading: "The Empress represents creativity, abundance, and self-expression. Make time for the things you love, appreciate the beauty around you, and let your creativity take up space.",
     playlist: "In My Own World",
     description: "For creative energy, beautiful things, and romanticizing everyday life.",
@@ -98,7 +98,7 @@ function showCards() {
     cardElement.innerHTML = `
       <div class="card-inner">
         <div class="card-front">
-          <img src="images/card-back.png" alt="Face-down tarot card">
+          <img src="images/card-back.jpg" alt="Face-down tarot card">
         </div>
 
         <div class="card-back">
