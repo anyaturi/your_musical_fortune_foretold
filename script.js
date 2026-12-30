@@ -82,7 +82,7 @@ function showCards() {
 
     cardElement.className = "tarot-card";
     cardElement.type = "button";
-    cardElement.innerHTML = "✦";
+    cardElement.innerHTML = `<img src="images/card-back.png" alt="Face-down tarot card">`;
 
     cardElement.addEventListener("click", () => {
       revealCard(card);
