@@ -1,3 +1,5 @@
+const IMAGE_PATH = "/your_musical_fortune_foretold/images/";
+
 const tarotCards = [
   {
     name: "The Sun",
@@ -97,28 +99,36 @@ function showCards() {
 
     cardElement.innerHTML = `
       <div class="card-inner">
+
         <div class="card-front">
-          <img src="images/card-back.jpg" alt="Face-down tarot card">
+          <img
+            src="${IMAGE_PATH}card-back.jpg"
+            alt="Face-down tarot card"
+          >
         </div>
 
         <div class="card-back">
-          <img src="images/${card.image}" alt="${card.name} tarot card">
+          <img
+            src="${IMAGE_PATH}${card.image}"
+            alt="${card.name} tarot card"
+          >
         </div>
+
       </div>
     `;
 
     cardElement.addEventListener("click", () => {
       if (cardElement.classList.contains("flipped")) return;
 
-      // Prevent selecting another card during the animation
+      // Prevent selecting another card
       cardContainer.querySelectorAll(".tarot-card").forEach((otherCard) => {
         otherCard.disabled = true;
       });
 
-      // Flip the chosen card
+      // Flip the selected card
       cardElement.classList.add("flipped");
 
-      // Show the reading after the flip
+      // Reveal the reading after the animation
       setTimeout(() => {
         revealCard(card);
       }, 1000);
@@ -135,7 +145,10 @@ function revealCard(card) {
   resultScreen.classList.remove("hidden");
 
   document.getElementById("revealed-card").innerHTML = `
-    <img src="images/${card.image}" alt="${card.name} tarot card">
+    <img
+      src="${IMAGE_PATH}${card.image}"
+      alt="${card.name} tarot card"
+    >
   `;
 
   document.getElementById("card-title").textContent = card.name;
