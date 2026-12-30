@@ -3,7 +3,7 @@ const IMAGE_PATH = "/your_musical_fortune_foretold/images/";
 const tarotCards = [
   {
     name: "The Sun",
-    image: "the-sun.jpg",
+    image: "the-sun.png",
     reading: "I see the sun peeking through the clouds! This is the day for big, bold steps. Be confident and sparkly because a breakthrough is coming!",
     playlist: "Sunny Days Ahead",
     description: "Because today is about feeling like anything is possible.",
@@ -11,7 +11,7 @@ const tarotCards = [
   },
   {
     name: "The Star",
-    image: "the-star.jpg",
+    image: "the-star.png",
     reading: "You might be feeling uncertain right now but that's okay because today is the day for hope. Let everything inspire you and be optimistic in the progress you are making!",
     playlist: "Starry Night",
     description: "Today's the day to make a wish upon a Star",
@@ -19,7 +19,7 @@ const tarotCards = [
   },
   {
     name: "The Lovers",
-    image: "the-lovers.jpg",
+    image: "the-lovers.png",
     reading: "Did you hear that click? The puzzle pieces are coming together! You're heading towards alignment. Let your thoughts clear and make conscious choices. Today, they matter.",
     playlist: "Love Letters",
     description: "For romance, friendship, butterflies, and all kinds of love.",
@@ -27,7 +27,7 @@ const tarotCards = [
   },
   {
     name: "The Fool",
-    image: "the-fool.jpg",
+    image: "the-fool.png",
     reading: "A new adventure might be closer than you think. The Fool represents fresh starts, curiosity, and taking a chance on something unfamiliar. Don't be afraid to embrace the unexpected.",
     playlist: "Life Is an Adventure",
     description: "For spontaneous adventures, new beginnings, and main character moments.",
@@ -35,7 +35,7 @@ const tarotCards = [
   },
   {
     name: "The Moon",
-    image: "the-moon.jpg",
+    image: "the-moon.png",
     reading: "The Moon invites you to trust your imagination and listen to your intuition. Not everything needs to make sense immediately. Sometimes the most interesting discoveries happen in the unknown.",
     playlist: "2 AM Thoughts",
     description: "For late-night drives, daydreams, and getting lost in your thoughts.",
@@ -43,7 +43,7 @@ const tarotCards = [
   },
   {
     name: "The Empress",
-    image: "the-empress.jpg",
+    image: "the-empress.png",
     reading: "The Empress represents creativity, abundance, and self-expression. Make time for the things you love, appreciate the beauty around you, and let your creativity take up space.",
     playlist: "In My Own World",
     description: "For creative energy, beautiful things, and romanticizing everyday life.",
