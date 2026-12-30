@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Daily Oracle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="room">
+
+    <section id="welcome-screen" class="screen">
+      <p class="eyebrow">✦ A LITTLE MAGIC AWAITS ✦</p>
+      <h1>The Daily Oracle</h1>
+      <p class="intro">
+        The stars have something waiting for you.
+        Choose a card and discover the music written in the stars.
+      </p>
+      <button id="begin-button">Enter the Reading</button>
+    </section>
+
+    <section id="reading-screen" class="screen hidden">
+      <p class="eyebrow">✦ YOUR READING ✦</p>
+      <h2>Choose a card</h2>
+      <p class="intro">Trust your intuition. Which one calls to you?</p>
+
+      <div id="card-container" class="card-container"></div>
+      <p id="card-hint">Choose one card to reveal your reading.</p>
+    </section>
+
+    <section id="result-screen" class="screen hidden">
+      <p class="eyebrow">✦ THE ORACLE HAS SPOKEN ✦</p>
+      <div id="revealed-card"></div>
+      <h2 id="card-title"></h2>
+      <p id="card-reading"></p>
+
+      <div class="playlist-section">
+        <p class="eyebrow">YOUR SOUNDTRACK</p>
+        <h3 id="playlist-title"></h3>
+        <p id="playlist-description"></p>
+        <a id="playlist-link" href="#" target="_blank" rel="noopener">
+          Listen on Spotify ↗
+        </a>
+      </div>
+
+      <button id="restart-button">Draw Again</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
