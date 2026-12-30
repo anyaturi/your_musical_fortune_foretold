@@ -49,7 +49,8 @@ const tarotCards = [
   }
 ];
 
-// Get website elements
+// GET WEBSITE ELEMENTS
+
 const welcomeScreen = document.getElementById("welcome-screen");
 const readingScreen = document.getElementById("reading-screen");
 const resultScreen = document.getElementById("result-screen");
@@ -58,20 +59,30 @@ const beginButton = document.getElementById("begin-button");
 const restartButton = document.getElementById("restart-button");
 const cardContainer = document.getElementById("card-container");
 
-// Shuffle cards and choose three
+// SHUFFLE CARDS AND CHOOSE THREE
+
 function getRandomCards() {
-  const shuffled = [...tarotCards].sort(() => Math.random() - 0.5);
+  const shuffled = [...tarotCards];
+
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
   return shuffled.slice(0, 3);
 }
 
-// Begin the reading
+// BEGIN THE READING
+
 beginButton.addEventListener("click", () => {
   welcomeScreen.classList.add("hidden");
   readingScreen.classList.remove("hidden");
+
   showCards();
 });
 
-// Display three face-down cards
+// DISPLAY THREE FACE-DOWN CARDS
+
 function showCards() {
   cardContainer.innerHTML = "";
 
@@ -82,17 +93,43 @@ function showCards() {
 
     cardElement.className = "tarot-card";
     cardElement.type = "button";
-    cardElement.innerHTML = `<img src="images/card-back.png" alt="Face-down tarot card">`;
+    cardElement.setAttribute("aria-label", "Reveal tarot card");
+
+    cardElement.innerHTML = `
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/card-back.png" alt="Face-down tarot card">
+        </div>
+
+        <div class="card-back">
+          <img src="images/${card.image}" alt="${card.name} tarot card">
+        </div>
+      </div>
+    `;
 
     cardElement.addEventListener("click", () => {
-      revealCard(card);
+      if (cardElement.classList.contains("flipped")) return;
+
+      // Prevent selecting another card during the animation
+      cardContainer.querySelectorAll(".tarot-card").forEach((otherCard) => {
+        otherCard.disabled = true;
+      });
+
+      // Flip the chosen card
+      cardElement.classList.add("flipped");
+
+      // Show the reading after the flip
+      setTimeout(() => {
+        revealCard(card);
+      }, 1000);
     });
 
     cardContainer.appendChild(cardElement);
   });
 }
 
-// Reveal the selected card
+// REVEAL THE SELECTED CARD
+
 function revealCard(card) {
   readingScreen.classList.add("hidden");
   resultScreen.classList.remove("hidden");
@@ -111,9 +148,11 @@ function revealCard(card) {
   playlistLink.href = card.link;
 }
 
-// Draw again
+// DRAW AGAIN
+
 restartButton.addEventListener("click", () => {
   resultScreen.classList.add("hidden");
   readingScreen.classList.remove("hidden");
+
   showCards();
 });
