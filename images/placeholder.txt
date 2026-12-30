@@ -1,0 +1,13 @@
+mood-music/
+├── index.html
+├── style.css
+├── script.js
+└── images/
+    ├── fortune-room.jpg
+    ├── card-back.png
+    ├── the-sun.png
+    ├── the-star.png
+    ├── the-lovers.png
+    ├── the-fool.png
+    ├── the-moon.png
+    └── the-empress.png
